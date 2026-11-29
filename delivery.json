@@ -754,7 +754,7 @@
     },
     "2026-11-29": {
       "deliveries": {},
-      "deployed": false,
+      "deployed": true,
       "files": {
         "analysis_momentum.html": "67908b277a7cbf1a40a29e4a9f042bfd0e9c75aaca2b3dd678307bdac45a2d60",
         "index.html": "67908b277a7cbf1a40a29e4a9f042bfd0e9c75aaca2b3dd678307bdac45a2d60",
