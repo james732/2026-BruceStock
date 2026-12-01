@@ -790,7 +790,7 @@
     },
     "2026-12-01": {
       "deliveries": {},
-      "deployed": false,
+      "deployed": true,
       "files": {
         "analysis_momentum.html": "ab70c0ef631db9e8e4c96c0e89ff408dda2de495b8a5be57de2412d1460f6c49",
         "index.html": "ab70c0ef631db9e8e4c96c0e89ff408dda2de495b8a5be57de2412d1460f6c49",
