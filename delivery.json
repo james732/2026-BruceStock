@@ -805,6 +805,15 @@
         "index.html": "ab70c0ef631db9e8e4c96c0e89ff408dda2de495b8a5be57de2412d1460f6c49",
         "report_metadata.json": "412019c8f635ae49776dfd97187ba0ab2d445287f6401c2a0455ff49b35d5ef3"
       }
+    },
+    "2026-12-02": {
+      "deliveries": {},
+      "deployed": false,
+      "files": {
+        "analysis_momentum.html": "abf6288aadc5e1e5fbaa89a48d59f0f15f9e7cdbb1b767f1f5e2c4ccd891d02c",
+        "index.html": "abf6288aadc5e1e5fbaa89a48d59f0f15f9e7cdbb1b767f1f5e2c4ccd891d02c",
+        "report_metadata.json": "e045f6b4f54976a531619756c2d75b7e96fda8cef5197ba2f0cb50af60b39491"
+      }
     }
   },
   "schema": 1,

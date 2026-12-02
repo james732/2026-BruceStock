@@ -1,0 +1,17 @@
+{
+  "content_sha256": "fdd5eddbde30c034222c091ba17526d495ec8c3f7ba5b92b1653c231b1604397",
+  "data_observed_at": "2026-12-02T21:55:11+08:00",
+  "generated_at": "2026-12-02T21:55:07+08:00",
+  "html_sha256": {
+    "analysis_momentum.html": "abf6288aadc5e1e5fbaa89a48d59f0f15f9e7cdbb1b767f1f5e2c4ccd891d02c",
+    "index.html": "abf6288aadc5e1e5fbaa89a48d59f0f15f9e7cdbb1b767f1f5e2c4ccd891d02c"
+  },
+  "market_as_of": "2026-12-02",
+  "mode": "daily",
+  "official": true,
+  "report_date": "2026-12-02",
+  "revision": 1,
+  "run_id": "46896637710",
+  "scheduled_for": "2026-12-02T20:18:00+08:00",
+  "source_sha": "5362f7587bb7cccaf465bd9be02d6ef309de6894"
+}
