@@ -991,8 +991,10 @@
         "7cc2f1e0d698f6d27b55614b3515f5b5cd6e7d14ed97140b52f9f6d09dddfa23": {
           "attempted_at": "2026-12-14T22:15:24.796835+08:00",
           "attempts": 1,
+          "message_id": "1a274e8a0fb8421e",
           "run_id": "49306019581",
-          "status": "sending"
+          "sent_at": "2026-12-14T22:15:32.708259+08:00",
+          "status": "sent"
         }
       },
       "deployed": true,
