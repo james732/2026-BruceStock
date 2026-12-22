@@ -1117,8 +1117,10 @@
         "7cc2f1e0d698f6d27b55614b3515f5b5cd6e7d14ed97140b52f9f6d09dddfa23": {
           "attempted_at": "2026-12-22T14:46:30.357528+08:00",
           "attempts": 1,
+          "message_id": "1a29c80819730b81",
           "run_id": "50993443776",
-          "status": "sending"
+          "sent_at": "2026-12-22T14:46:37.331104+08:00",
+          "status": "sent"
         }
       },
       "deployed": true,
