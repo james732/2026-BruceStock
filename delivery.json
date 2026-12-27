@@ -1221,7 +1221,14 @@
       }
     },
     "2026-12-27": {
-      "deliveries": {},
+      "deliveries": {
+        "7cc2f1e0d698f6d27b55614b3515f5b5cd6e7d14ed97140b52f9f6d09dddfa23": {
+          "attempted_at": "2026-12-27T21:26:10.399787+08:00",
+          "attempts": 1,
+          "run_id": "52115061650",
+          "status": "sending"
+        }
+      },
       "deployed": true,
       "files": {
         "analysis_momentum.html": "dad8e6c0b5c27b53ca8c7cde31b48a2d097ec70175936787f81645b4fad3cf64",
