@@ -1243,8 +1243,10 @@
         "7cc2f1e0d698f6d27b55614b3515f5b5cd6e7d14ed97140b52f9f6d09dddfa23": {
           "attempted_at": "2026-12-29T01:54:55.468987+08:00",
           "attempts": 1,
+          "message_id": "1a2bdca9b7959b04",
           "run_id": "52351862745",
-          "status": "sending"
+          "sent_at": "2026-12-29T01:55:02.259390+08:00",
+          "status": "sent"
         }
       },
       "deployed": true,
