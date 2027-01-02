@@ -1321,7 +1321,7 @@
     },
     "2027-01-02": {
       "deliveries": {},
-      "deployed": false,
+      "deployed": true,
       "files": {
         "analysis_momentum.html": "d8c71382052a640391d231061aaa4fbad1a8397fdb4918dcdae59e4f5f2b697d",
         "index.html": "d8c71382052a640391d231061aaa4fbad1a8397fdb4918dcdae59e4f5f2b697d",
